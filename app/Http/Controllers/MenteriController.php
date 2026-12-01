@@ -35,7 +35,7 @@ class MenteriController extends Controller
         Menteri::create($validated);
 
         return redirect()
-            ->route('menteris.index')
+            ->route('menteri.index')
             ->with('success', 'Data menteri berhasil ditambahkan!');
     }
 
@@ -65,7 +65,7 @@ class MenteriController extends Controller
         $menteri->update($validated);
 
         return redirect()
-            ->route('menteris.index')
+            ->route('menteri.index')
             ->with('success', 'Data menteri berhasil diperbarui!');
     }
 
@@ -75,7 +75,7 @@ class MenteriController extends Controller
         $menteri->delete();
 
         return redirect()
-            ->route('menteris.index')
+            ->route('menteri.index')
             ->with('success', 'Data menteri berhasil dihapus!');
     }
 }

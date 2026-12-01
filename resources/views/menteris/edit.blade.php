@@ -109,7 +109,7 @@
             </div>
         @endif
 
-        <form action="{{ route('menteris.update', $menteri->id) }}" method="POST">
+        <form action="{{ route('menteri.update', $menteri->id) }}" method="POST">
 
             @csrf
             @method('PUT')
@@ -167,7 +167,7 @@
                     Update Data
                 </button>
 
-                <a href="{{ route('menteris.index') }}" class="btn btn-secondary">
+                <a href="{{ route('menteri.index') }}" class="btn btn-secondary">
                     Kembali
                 </a>
             </div>

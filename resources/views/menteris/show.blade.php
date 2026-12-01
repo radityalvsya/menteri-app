@@ -132,12 +132,12 @@
 
         <div class="actions">
 
-            <a href="{{ route('menteris.index') }}"
+            <a href="{{ route('menteri.index') }}"
                class="btn btn-primary">
                 Kembali
             </a>
 
-            <a href="{{ route('menteris.edit', $menteri->id) }}"
+            <a href="{{ route('menteri.edit', $menteri->id) }}"
                class="btn btn-edit">
                 Edit Data
             </a>

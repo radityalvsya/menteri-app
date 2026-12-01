@@ -162,7 +162,7 @@
         <div class="header">
             <h2>Daftar Menteri</h2>
 
-            <a href="{{ route('menteris.create') }}"
+            <a href="{{ route('menteri.create') }}"
                class="btn btn-primary">
                 + Tambah Menteri
             </a>
@@ -226,20 +226,15 @@
 
                                 <div class="action">
 
-                                    <a href="{{ route('menteris.show', $menteri->id) }}"
-       class="btn btn-primary">
-        Detail
-    </a>
-
-                                    <!-- Tombol Edit -->
-                                    <a href="{{ route('menteris.edit', $menteri->id) }}"
+                                     <!-- Tombol Edit -->
+                                    <a href="{{ route('menteri.edit', $menteri->id) }}"
                                        class="btn btn-edit">
                                         Edit
                                     </a>
 
                                     <!-- Tombol Delete -->
                                     <form
-                                        action="{{ route('menteris.destroy', $menteri->id) }}"
+                                        action="{{ route('menteri.destroy', $menteri->id) }}"
                                         method="POST"
                                         onsubmit="return confirm('Apakah kamu yakin ingin menghapus data menteri ini?')"
                                     >

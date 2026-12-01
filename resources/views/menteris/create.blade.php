@@ -111,7 +111,7 @@
             </div>
         @endif
 
-        <form action="{{ route('menteris.store') }}" method="POST">
+        <form action="{{ route('menteri.store') }}" method="POST">
 
             @csrf
 
@@ -171,7 +171,7 @@
                     Simpan Data
                 </button>
 
-                <a href="{{ route('menteris.index') }}"
+                <a href="{{ route('menteri.index') }}"
                    class="btn btn-secondary">
                     Kembali
                 </a>
